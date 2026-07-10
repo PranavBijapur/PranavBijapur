@@ -1,4 +1,4 @@
-Hi, I’m Pranav Bijapur 👋<br><br>A developer from Melbourne who loves building meaningful software and constantly learning new tech.<br><br>💡 Passionate about backend development, cloud computing, and clean architecture.<br><br>🛠️ Tech Stack: C# · .NET · React · Node.js · AWS · Azure · SQL<br><br>📈 On a journey to become a full-stack cloud developer — one project at a time.<br><br>🌱 Learning: Azure Cloud, DevSecOps, and API-first principles<br><br>📬 Reach me at: LinkedIn
+Hi, I’m Pranav Bijapur 👋<br><br>💡 Passionate about backend development, cloud computing, and clean architecture.<br><br>🛠️ Tech Stack: C# · .NET · React · Node.js · AWS · Azure · SQL<br><br>📈 On a journey to become a full-stack cloud developer — one project at a time.<br><br>🌱 Learning: Azure Cloud, DevSecOps, and API-first principles<br><br>📬 Reach me at: LinkedIn
 
 
 ## 🌐 Socials:
